@@ -1,93 +1,88 @@
 <!DOCTYPE html>
 <html lang="uk">
-<head><style>
-@font-face {
-  font-family: "Optimistic";
-  font-style: normal;
-  font-weight: 400 600;
-  font-display: swap;
-  src: url("/fonts/OptimisticAI_VF_Optimized.woff2") format("woff2");
-}
-@font-face {
-  font-family: "Optimistic Mono";
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url("/fonts/OptimisticMono_W_TextRegular.woff2") format("woff2");
-}
-:where(html) {
-  font-family: "Optimistic", system-ui, sans-serif;
-}
-:where(code, pre, kbd, samp) {
-  font-family: "Optimistic Mono", ui-monospace, monospace;
-}
-</style>
+<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Будинок в Переї 186м² - 320.000€ | Perea House for Sale</title>
+<title>Perea House 186m² - 320,000€</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Fraunces:wght@700&display=swap" rel="stylesheet">
 <style>
-body{font-family:Manrope,system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}
-header{position:sticky;top:0;background:#0f172a;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:10}
-.lang{display:flex;gap:6px;background:#fff2;padding:6px;border-radius:999px}
-.lang button{border:0;padding:6px 12px;border-radius:999px;cursor:pointer;font-weight:700;background:transparent;color:#cbd5e1}
-.lang button.active{background:#fff;color:#0f172a}
-.hero{max-width:1100px;margin:0 auto;padding:24px 16px}
-.badge{display:inline-flex;background:#e0f2fe;color:#075985;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;margin-bottom:12px}
-h1{font-size:42px;line-height:0.95;margin:12px 0;font-weight:800;letter-spacing:-1px}
-.price{font-size:56px;font-weight:800;margin:12px 0}
-.card{background:#fff;border-radius:24px;padding:20px;box-shadow:0 10px 30px rgba(0,0,0,.08);margin:16px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
-.item{background:#f1f5f9;padding:12px;border-radius:16px;font-size:14px}
-.cta{display:inline-flex;background:#0f172a;color:#fff;padding:14px 20px;border-radius:999px;text-decoration:none;font-weight:700;margin-top:12px}
-img{width:100%;border-radius:20px;display:block}
-@media(max-width:700px){h1{font-size:32px}.price{font-size:40px}}
+*{box-sizing:border-box}body{margin:0;font-family:Manrope,sans-serif;background:#fbfaf7;color:#0f172a}
+.header{position:sticky;top:0;z-index:20;background:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #e7e5e4}
+.langs{display:flex;background:#f1f5f9;border-radius:999px;padding:4px}
+.langs button{border:0;padding:8px 14px;border-radius:999px;font-weight:700;cursor:pointer;color:#64748b;background:transparent}
+.langs button.active{background:#0f4c75;color:#fff}
+.btn{padding:12px 20px;border-radius:999px;font-weight:800;text-decoration:none}
+.btn-dark{background:#111827;color:#fff}.btn-beige{background:#f5d79a;color:#111827}
+.wrap{max-width:1160px;margin:0 auto;padding:16px;display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+@media(max-width:800px){.wrap{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:28px;padding:22px;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+.badge{display:inline-block;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;background:#f1f5f9;margin:3px}
+.badge.blue{background:#0f4c75;color:#fff}.badge.black{background:#111827;color:#fff}.badge.green{background:#dcfce7;color:#166534}
+h1{font-family:Fraunces,serif;font-size:42px;line-height:.95;margin:10px 0}
+.img{width:100%;height:520px;object-fit:cover;border-radius:24px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}
+.stat{background:#fff;border-radius:20px;padding:14px}
+.k{font-size:11px;color:#64748b}.v{font-size:26px;font-weight:800}
 </style>
 </head>
 <body>
-<header>
-<div style="font-weight:800;letter-spacing:1px">ЕКСКЛЮЗИВ • ПЕРЕЯ • 320,000€</div>
-<div class="lang"><button onclick="setLang('ua')" id="b-ua" class="active">UA</button><button onclick="setLang('ru')" id="b-ru">RU</button><button onclick="setLang('el')" id="b-el">EL</button><button onclick="setLang('en')" id="b-en">EN</button></div>
-<a class="cta" style="margin:0;background:#22c55e" href="https://wa.me/306944476923">WhatsApp</a>
-</header>
-<div class="hero">
-<div class="badge" id="badge">ДІМ ДЛЯ ВЕЛИКОЇ РОДИНИ • ПЕРЕЯ</div>
-<h1 id="h1">БУДИНОК ДЛЯ ВЕЛИКОЇ РОДИНИ В ПЕРЕЇ<br><span style="color:#075985">186 м² | 1 КМ ДО МОРЯ</span></h1>
-<p id="sub" style="color:#475569;max-width:700px">4 рівні, капремонт 2025, без вогкості, 5 хв до аеропорту Салоніки SKG, 22 години Київ-Перея на авто. Тихий котеджний городок з великим садом.</p>
+<div class="header">
+<div><b>PE</b> • PEREA</div>
+<div class="langs">
+<button id="b-ua" class="active" onclick="setLang('ua')">UA</button>
+<button id="b-ru" onclick="setLang('ru')">RU</button>
+<button id="b-el" onclick="setLang('el')">EL</button>
+<button id="b-en" onclick="setLang('en')">EN</button>
+</div>
+<a class="btn btn-dark" href="https://wa.me/306944476923">WhatsApp</a>
+</div>
+
+<div class="wrap">
+<div>
 <div class="card">
-<div class="price">320,000 €</div>
-<div id="priceNote" style="color:#16a34a;font-weight:700">Підходить під ВНЖ Греції (250k+ поріг перевищено) • Фіксована ціна</div>
-<a class="cta" href="tel:+306944476923">+30 694 447 69 23 | Viber / WhatsApp</a>
+<span class="badge green" id="vnzh">Підходить під ВНЖ Греції (250k+ поріг перевищено)</span>
+<span class="badge">ДІМ ДЛЯ ВЕЛИКОЇ РОДИНИ - ПЕРЕЯ</span>
+<h1 id="h1">БУДИНОК ДЛЯ ВЕЛИКОЇ РОДИНИ В ПЕРЕЇ<br><span style="color:#0f4c75">186 М² | 1 КМ ДО МОРЯ</span></h1>
+<p id="p1">4 рівні, капремонт 2025, без вологості. 5 хв до аеропорту Салоніки SKG. 22 години Київ-Перея на авто. Тихий котеджний городок з великим садом.</p>
+<div><span class="badge blue">320,000 €</span><span class="badge">186м² / 4 рівні</span><span class="badge">2 сади · 2 балкони</span><span class="badge">Паркінг 2 авто</span></div>
+
+<div class="stats">
+<div class="stat"><div class="k" id="k1">ПЛОЩА</div><div class="v">186 m²</div></div>
+<div class="stat"><div class="k" id="k2">ДО МОРЯ</div><div class="v">1 КМ</div></div>
+<div class="stat" style="background:#0f4c75;color:#fff"><div class="k" style="color:#a8c5da">АЕРОПОРТ</div><div class="v">5 ХВ SKG</div></div>
 </div>
-<img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200" alt="House exterior" id="img1">
-<div class="card">
-<h3>Характеристики</h3>
-<div class="grid" id="grid">
-<div class="item">📐 186 м² / 4 рівні</div>
-<div class="item">🛠️ 1996 / капремонт 2025</div>
-<div class="item">🌊 1 км до моря</div>
-<div class="item">✈️ 5 хв до аеропорту SKG</div>
-<div class="item">🌳 2 сади + 2 балкони</div>
-<div class="item">🔥 Камін + газовий котел</div>
-<div class="item">🅿️ Закритий паркінг 2 авто</div>
-<div class="item">✅ Без сирості та плісняви</div>
+
+<div style="display:flex;gap:10px;margin-top:12px">
+<a class="btn btn-dark" href="tel:+306944476923">+30 694 447 69 23</a>
+<a class="btn btn-beige" id="btnWa" href="https://wa.me/306944476923">Написати в WhatsApp</a>
+</div>
+<p style="color:#64748b;font-size:13px;text-align:center" id="note">Відповідаємо українською / російською. Зустрінемо в аеропорту SKG. Ціна нетто 320,000€.</p>
+</div>
+</div>
+
+<div>
+<img class="img" src="exterior.jpg" alt="Perea House exterior">
+<div class="card" style="margin-top:12px">
+<video controls style="width:100%;border-radius:16px"><source src="video.mp4" type="video/mp4"></video>
+<p id="videoNote" style="font-size:12px;color:#64748b">Додай video.mp4 в репо - ролик з'явиться тут</p>
 </div>
 </div>
 </div>
+
 <script>
-const t={
-ua:{badge:"ДІМ ДЛЯ ВЕЛИКОЇ РОДИНИ • ПЕРЕЯ",h1:"БУДИНОК ДЛЯ ВЕЛИКОЇ РОДИНИ В ПЕРЕЇ<br><span style='color:#075985'>186 м² | 1 КМ ДО МОРЯ</span>",sub:"4 рівні, капремонт 2025, без вогкості, 5 хв до аеропорту Салоніки SKG, 22 години Київ-Перея на авто. Тихий котеджний городок з великим садом.",priceNote:"Підходить під ВНЖ Греції (250k+ поріг перевищено) • Фіксована ціна"},
-ru:{badge:"ДОМ ДЛЯ БОЛЬШОЙ СЕМЬИ • ПЕРЕЯ",h1:"ДОМ ДЛЯ БОЛЬШОЙ СЕМЬИ В ПЕРЕЕ<br><span style='color:#075985'>186 м² | 1 КМ ДО МОРЯ</span>",sub:"4 уровня, капремонт 2025, без сырости, 5 мин до аэропорта Салоники SKG, 22 часа Киев-Перея на авто. Тихий коттеджный городок.",priceNote:"Подходит под ВНЖ Греции • Фиксированная цена 320.000€"},
-el:{badge:"ΣΠΙΤΙ ΓΙΑ ΜΕΓΑΛΗ ΟΙΚΟΓΕΝΕΙΑ • ΠΕΡΑΙΑ",h1:"ΣΠΙΤΙ ΓΙΑ ΜΕΓΑΛΗ ΟΙΚΟΓΕΝΕΙΑ ΣΤΗΝ ΠΕΡΑΙΑ<br><span style='color:#075985'>186 τ.μ. | 1 ΧΛΜ ΑΠΟ ΤΗ ΘΑΛΑΣΣΑ</span>",sub:"4 επίπεδα, ανακαίνιση 2025, χωρίς υγρασία, 5 λεπτά από αεροδρόμιο SKG. Ήσυχο συγκρότημα κατοικιών.",priceNote:"Κατάλληλο για άδεια διαμονής • Τιμή 320.000€"},
-en:{badge:"HOUSE FOR LARGE FAMILY • PEREA",h1:"HOUSE FOR LARGE FAMILY IN PEREA<br><span style='color:#075985'>186 m² | 1 KM TO SEA</span>",sub:"4 levels, renovation 2025, no dampness, 5 min to SKG airport, 22h Kyiv-Perea by car. Quiet cottage complex with large garden.",priceNote:"Suitable for Greece residency • Fixed price 320,000€"}
+const T={
+ua:{h1:"БУДИНОК ДЛЯ ВЕЛИКОЇ РОДИНИ В ПЕРЕЇ<br><span style='color:#0f4c75'>186 М² | 1 КМ ДО МОРЯ</span>",p1:"4 рівні, капремонт 2025, без вологості. 5 хв до аеропорту Салоніки SKG. 22 години Київ-Перея на авто. Тихий котеджний городок з великим садом.",k1:"ПЛОЩА",k2:"ДО МОРЯ",btnWa:"Написати в WhatsApp",note:"Відповідаємо українською / російською. Зустрінемо в аеропорту SKG. Ціна нетто 320,000€.",vnzh:"Підходить під ВНЖ Греції (250k+ поріг перевищено)",videoNote:"Додай video.mp4 в репо - ролик з'явиться тут"},
+ru:{h1:"ДОМ ДЛЯ БОЛЬШОЙ СЕМЬИ В ПЕРЕЕ<br><span style='color:#0f4c75'>186 М² | 1 КМ ДО МОРЯ</span>",p1:"4 уровня, капремонт 2025, без сырости. 5 мин до аэропорта Салоники SKG. 22 часа Киев-Перея на авто. Тихий коттеджный городок с большим садом.",k1:"ПЛОЩАДЬ",k2:"ДО МОРЯ",btnWa:"Написать в WhatsApp",note:"Отвечаем на украинском / русском. Встретим в аэропорту SKG. Цена нетто 320,000€.",vnzh:"Подходит под ВНЖ Греции (порог 250k+ превышен)",videoNote:"Залей video.mp4 в репо - ролик появится тут"},
+el:{h1:"ΣΠΙΤΙ ΓΙΑ ΜΕΓΑΛΗ ΟΙΚΟΓΕΝΕΙΑ ΣΤΗΝ ΠΕΡΑΙΑ<br><span style='color:#0f4c75'>186 ΤΜ | 1 ΧΛΜ ΑΠΟ ΘΑΛΑΣΣΑ</span>",p1:"4 επίπεδα, ανακαίνιση 2025, χωρίς υγρασία. 5 λεπτά από αεροδρόμιο SKG. Ήσυχο συγκρότημα με μεγάλο κήπο.",k1:"ΕΜΒΑΔΟΝ",k2:"ΠΡΟΣ ΘΑΛΑΣΣΑ",btnWa:"Γράψτε στο WhatsApp",note:"Μιλάμε ελληνικά / αγγλικά. Παραλαβή από SKG. Τιμή 320,000€.",vnzh:"Κατάλληλο για Golden Visa",videoNote:"Ανεβάστε video.mp4"},
+en:{h1:"HOUSE FOR LARGE FAMILY IN PEREA<br><span style='color:#0f4c75'>186 M² | 1 KM TO SEA</span>",p1:"4 levels, renovation 2025, no dampness. 5 min to Thessaloniki Airport SKG. 22h Kyiv-Perea by car. Quiet cottage town with large garden.",k1:"AREA",k2:"TO SEA",btnWa:"Write on WhatsApp",note:"We speak English / Russian. Pickup at SKG. Net price 320,000€.",vnzh:"Eligible for Greece Residency",videoNote:"Upload video.mp4 to show tour"}
 };
 function setLang(l){
-document.querySelectorAll('.lang button').forEach(b=>b.classList.remove('active'));
-document.getElementById('b-'+l).classList.add('active');
-document.getElementById('badge').innerHTML=t[l].badge;
-document.getElementById('h1').innerHTML=t[l].h1;
-document.getElementById('sub').innerHTML=t[l].sub;
-document.getElementById('priceNote').innerHTML=t[l].priceNote;
+document.querySelectorAll('.langs button').forEach(b=>b.classList.remove('active'));document.getElementById('b-'+l).classList.add('active');
+const d=T[l];document.getElementById('h1').innerHTML=d.h1;document.getElementById('p1').innerText=d.p1;
+document.getElementById('k1').innerText=d.k1;document.getElementById('k2').innerText=d.k2;
+document.getElementById('btnWa').innerText=d.btnWa;document.getElementById('note').innerText=d.note;
+document.getElementById('vnzh').innerText=d.vnzh;document.getElementById('videoNote').innerText=d.videoNote;
 }
 </script>
-<script>(function(){var loc=location.href.replace(/#.*$/,"");var ATTR_NAMES=["data-product-id","data-productid","data-product_id","product-id","productid","product_id","data-source-entity-id","source-entity-id","source_entity_id","data-product","data-metadata","data-meta"];var DATASET_KEYS=["productId","productid","product_id","sourceEntityId","sourceentityid","source_entity_id","product","metadata","meta"];function readProductId(value){if(typeof value!=="string"||value.length===0)return null;if(/^[0-9]{6,}$/.test(value))return value;var match=value.match(/(?:product(?:_|-)?id|source(?:_|-)?entity(?:_|-)?id)["'=:\s]+([0-9]{6,})/i);return match?match[1]:null}function extractProductId(start){for(var node=start;node&&node!==document.body;node=node.parentElement){for(var i=0;i<ATTR_NAMES.length;i++){var attrValue=node.getAttribute&&node.getAttribute(ATTR_NAMES[i]);var attrProductId=readProductId(attrValue);if(attrProductId)return attrProductId}var dataset=node.dataset||null;if(dataset){for(var j=0;j<DATASET_KEYS.length;j++){var dataValue=dataset[DATASET_KEYS[j]];var dataProductId=readProductId(dataValue);if(dataProductId)return dataProductId}}}return null}function isInlineMediaSlotElement(node){return !!(node&&node.getAttribute&&node.getAttribute("data-clippy-inline-media-slot")!==null)}function findInlineMediaSlot(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(isInlineMediaSlotElement(node))return node}return null}function readInlineMediaUrl(node){if(!node)return null;return node.getAttribute&&((node.getAttribute("data-clippy-inline-media-url")||node.getAttribute("data-url")||node.getAttribute("data_url")))||node.href||null}function stripHash(url){return String(url).replace(/#.*$/,"")}function urlsMatch(a,b){if(!a||!b)return false;try{return stripHash(new URL(a,loc).href)===stripHash(new URL(b,loc).href)}catch(_){return stripHash(a)===stripHash(b)}}function isFirstPartyReelUrl(value){try{var url=new URL(value,loc);if(url.protocol!=="https:")return false;var host=url.hostname.toLowerCase();var supported=host==="instagram.com"||host.endsWith(".instagram.com")||host==="facebook.com"||host.endsWith(".facebook.com");return supported&&/\/reels?\//i.test(url.pathname)}catch(_){return false}}function isInlineMediaUrlClick(node,href){var slot=findInlineMediaSlot(node);if(!slot)return false;var slotUrl=readInlineMediaUrl(slot);if(slotUrl)return urlsMatch(href,slotUrl);return isFirstPartyReelUrl(href)}function findDataHref(start){for(var node=start;node&&node!==document.body;node=node.parentElement){if(node.getAttribute){var href=node.getAttribute("data-href")||node.getAttribute("data-url");if(href)return{href:href,node:node}}}return null}var nativeOpen=window.open;window.open=function(url){if(parent!==window&&typeof url==="string"&&/^https?:\/\//.test(url)){parent.postMessage({type:"ecto:usercontent-link-click",href:url},"*");return null}return nativeOpen?nativeOpen.apply(window,arguments):null};document.addEventListener("click",function(e){var target=e.target instanceof Element?e.target:null;if(!target)return;if(parent===window)return;var a=target.closest?target.closest("a[href]"):null;if(a&&a.href&&/^https?:\/\//.test(a.href)&&a.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(a,a.href))return;var productId=extractProductId(target)||extractProductId(a);if(productId){e.preventDefault();parent.postMessage({type:"ecto-artifact-link-click",productId:productId},"*");return}e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:a.href},"*");return}var dataHref=findDataHref(target);if(dataHref&&/^https?:\/\//.test(dataHref.href)&&dataHref.href.replace(/#.*$/,"")!==loc){if(isInlineMediaUrlClick(dataHref.node,dataHref.href))return;e.preventDefault();parent.postMessage({type:"ecto:usercontent-link-click",href:dataHref.href},"*")}},true)})();</script><script>(function(){var FOCUS_TYPE="ecto:artifact-focus-request";var CLOSE_TYPE="ecto:artifact-close-request";function focusArtifactDocument(){var body=document.body;if(!body)return;try{window.focus();}catch(e){}if(!body.hasAttribute("tabindex"))body.setAttribute("tabindex","-1");try{body.focus({preventScroll:true});}catch(e){try{body.focus();}catch(e2){}}}window.addEventListener("message",function(event){if(event.source!==window.parent)return;var data=event.data;if(!data||typeof data!=="object"||data.type!==FOCUS_TYPE)return;if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",focusArtifactDocument,{once:true});return;}focusArtifactDocument();});window.addEventListener("keydown",function(event){if(event.key!=="Escape")return;window.setTimeout(function(){if(event.defaultPrevented)return;window.parent.postMessage({type:CLOSE_TYPE},"*");},0);});})();</script></body>
+</body>
 </html>
